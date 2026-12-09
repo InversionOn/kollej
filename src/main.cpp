@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 
 using namespace std;
 
@@ -41,6 +42,7 @@ void PrintCar(const Car &car) {
 int main() {
   Car car{"Lexus", 213, 12.0, FuelType::DIESEL};
   Car car2;
-  PrintCar(car);
-  PrintCar(car2);
+  vector<Car> cars= {car, car2};
+  PrintCar(cars[0]);
+  PrintCar(cars[1]);
 }
